@@ -18,8 +18,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10214016944878"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd547.okcdn.ru/expires/1796932960693/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.57/type/5/sig/Xk1nEOnjYgs/ct/8/urls/176.112.172.6/clientType/0/zs/43/id/9083601685230/rjr/8/video/",
+    "URLS_DIRECTAS": [
+      "https://vd547.okcdn.ru/expires/1796932960693/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.57/type/5/sig/Xk1nEOnjYgs/ct/8/urls/176.112.172.6/clientType/0/zs/43/id/9083601685230/rjr/8/video/"
+    ]
   },
   {
     "CATEGORIA": "POKEMON",
@@ -40,10 +42,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10213891443438"
     ],
-    "URL_DIRECTA": "https://vd659.okcdn.ru/expires/1796873618062/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.10/type/5/sig/_Wg_4I7LVyg/ct/8/urls/176.112.172.82/clientType/0/zs/43/id/9083416742638/rjr/8/video/",
-    "URLS_DIRECTAS": [
-      "https://vd659.okcdn.ru/expires/1796873618062/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.10/type/5/sig/_Wg_4I7LVyg/ct/8/urls/176.112.172.82/clientType/0/zs/43/id/9083416742638/rjr/8/video/"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "POKEMON",
@@ -64,9 +64,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10207933893358"
     ],
-    "URL_DIRECTA": "https://vd711.okcdn.ru/expires/1796873629661/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.27/type/5/sig/d9rs9TPYFiM/ct/8/urls/185.226.55.48/clientType/0/zs/43/id/9074635770606/rjr/8/video/",
+    "URL_DIRECTA": "https://vd711.okcdn.ru/expires/1796932966170/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.27/type/5/sig/wcOjH5hNajc/ct/8/urls/95.163.35.123/clientType/0/zs/43/id/9074635770606/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd711.okcdn.ru/expires/1796873629661/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.27/type/5/sig/d9rs9TPYFiM/ct/8/urls/185.226.55.48/clientType/0/zs/43/id/9074635770606/rjr/8/video/"
+      "https://vd711.okcdn.ru/expires/1796932966170/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.27/type/5/sig/wcOjH5hNajc/ct/8/urls/95.163.35.123/clientType/0/zs/43/id/9074635770606/rjr/8/video/"
     ]
   },
   {
@@ -88,9 +88,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10213846485742"
     ],
-    "URL_DIRECTA": "https://vd557.okcdn.ru/expires/1796873634233/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.67/type/5/sig/X6Ago5tkinA/ct/8/urls/178.237.23.12/clientType/0/zs/43/id/9083347995374/rjr/8/video/",
+    "URL_DIRECTA": "https://vd557.okcdn.ru/expires/1796932969706/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.67/type/5/sig/sVskCyl_YC8/ct/8/urls/178.237.23.12/clientType/0/zs/43/id/9083347995374/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd557.okcdn.ru/expires/1796873634233/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.67/type/5/sig/X6Ago5tkinA/ct/8/urls/178.237.23.12/clientType/0/zs/43/id/9083347995374/rjr/8/video/"
+      "https://vd557.okcdn.ru/expires/1796932969706/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.67/type/5/sig/sVskCyl_YC8/ct/8/urls/178.237.23.12/clientType/0/zs/43/id/9083347995374/rjr/8/video/"
     ]
   },
   {
@@ -112,8 +112,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10209735346926"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd549.okcdn.ru/expires/1796932973401/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.59/type/5/sig/1g6wpweB_AY/ct/8/urls/95.163.35.10/clientType/0/zs/43/id/9077317372654/rjr/8/video/",
+    "URLS_DIRECTAS": [
+      "https://vd549.okcdn.ru/expires/1796932973401/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.59/type/5/sig/1g6wpweB_AY/ct/8/urls/95.163.35.10/clientType/0/zs/43/id/9077317372654/rjr/8/video/"
+    ]
   },
   {
     "CATEGORIA": "POKEMON",
@@ -134,9 +136,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10209981565678"
     ],
-    "URL_DIRECTA": "https://vd657.okcdn.ru/expires/1796873643289/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.8/type/5/sig/KeBGfD9y_5Q/ct/8/urls/185.226.55.46/clientType/0/zs/43/id/9077719042798/rjr/8/video/",
+    "URL_DIRECTA": "https://vd657.okcdn.ru/expires/1796932976596/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.8/type/5/sig/0k20OPZPHbI/ct/8/urls/185.226.55.46/clientType/0/zs/43/id/9077719042798/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd657.okcdn.ru/expires/1796873643289/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.8/type/5/sig/KeBGfD9y_5Q/ct/8/urls/185.226.55.46/clientType/0/zs/43/id/9077719042798/rjr/8/video/"
+      "https://vd657.okcdn.ru/expires/1796932976596/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.8/type/5/sig/0k20OPZPHbI/ct/8/urls/185.226.55.46/clientType/0/zs/43/id/9077719042798/rjr/8/video/"
     ]
   },
   {
@@ -158,9 +160,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10262625651438"
     ],
-    "URL_DIRECTA": "https://vd625.okcdn.ru/expires/1796873648183/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.180.203.11/type/5/sig/PQdUGjppfpk/ct/8/urls/178.237.23.8/clientType/0/zs/43/id/9156175203054/rjr/8/video/",
+    "URL_DIRECTA": "https://vd625.okcdn.ru/expires/1796932982278/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.180.203.11/type/5/sig/sqn6LV-XzMk/ct/8/urls/178.237.23.8/clientType/0/zs/43/id/9156175203054/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd625.okcdn.ru/expires/1796873648183/srcIp/20.115.213.83/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.180.203.11/type/5/sig/PQdUGjppfpk/ct/8/urls/178.237.23.8/clientType/0/zs/43/id/9156175203054/rjr/8/video/"
+      "https://vd625.okcdn.ru/expires/1796932982278/srcIp/48.217.35.241/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.180.203.11/type/5/sig/sqn6LV-XzMk/ct/8/urls/178.237.23.8/clientType/0/zs/43/id/9156175203054/rjr/8/video/"
     ]
   }
 ]
