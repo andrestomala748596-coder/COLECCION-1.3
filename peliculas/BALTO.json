@@ -18,9 +18,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9033312242299"
     ],
-    "URL_DIRECTA": "https://vd338.okcdn.ru/expires/1797681259083/srcIp/3.41.210.73/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/176.112.172.77/type/3/sig/b2cjDXbL8AQ/ct/8/urls/95.163.35.6/clientType/0/zs/43/id/7846414322299/rjr/8/video/",
+    "URL_DIRECTA": "https://ok6-13.vkuser.net/expires/1797700442703/srcIp/3.42.157.142/pr/10/srcAg/CHROME/ch/1676822812/ms/95.142.206.140/type/3/sig/uMMn8GsB-wE/ct/8/urls/176.112.172.77%3B95.163.35.6/clientType/0/zs/43/id/7846414322299/video/",
     "URLS_DIRECTAS": [
-      "https://vd338.okcdn.ru/expires/1797681259083/srcIp/3.41.210.73/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/176.112.172.77/type/3/sig/b2cjDXbL8AQ/ct/8/urls/95.163.35.6/clientType/0/zs/43/id/7846414322299/rjr/8/video/"
+      "https://ok6-13.vkuser.net/expires/1797700442703/srcIp/3.42.157.142/pr/10/srcAg/CHROME/ch/1676822812/ms/95.142.206.140/type/3/sig/uMMn8GsB-wE/ct/8/urls/176.112.172.77%3B95.163.35.6/clientType/0/zs/43/id/7846414322299/video/"
     ]
   },
   {
@@ -64,9 +64,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9033311455867"
     ],
-    "URL_DIRECTA": "https://vd591.okcdn.ru/expires/1797681263784/srcIp/3.41.210.73/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.29.10/type/3/sig/5i_x3q1Hz-Q/ct/8/urls/176.112.172.23/clientType/0/zs/43/id/7846412225147/rjr/8/scl/5/video/",
+    "URL_DIRECTA": "https://vd591.okcdn.ru/expires/1797700448765/srcIp/3.42.157.142/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.29.10/type/3/sig/eTAXuh2jWTo/ct/8/urls/176.112.172.23/clientType/0/zs/43/id/7846412225147/rjr/8/scl/5/video/",
     "URLS_DIRECTAS": [
-      "https://vd591.okcdn.ru/expires/1797681263784/srcIp/3.41.210.73/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.29.10/type/3/sig/5i_x3q1Hz-Q/ct/8/urls/176.112.172.23/clientType/0/zs/43/id/7846412225147/rjr/8/scl/5/video/"
+      "https://vd591.okcdn.ru/expires/1797700448765/srcIp/3.42.157.142/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.29.10/type/3/sig/eTAXuh2jWTo/ct/8/urls/176.112.172.23/clientType/0/zs/43/id/7846412225147/rjr/8/scl/5/video/"
     ]
   }
 ]
