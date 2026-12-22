@@ -18,9 +18,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7345850157700"
     ],
-    "URL_DIRECTA": "https://vd463.okcdn.ru/?expires=1798032650836&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.98&type=5&sig=DoRicsF6P5w&ct=0&urls=185.180.203.55&clientType=0&zs=43&id=6550748924548&rjr=8",
+    "URL_DIRECTA": "https://vd463.okcdn.ru/?expires=1798066799814&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.98&type=5&sig=tQ0p6wz8PAw&ct=0&urls=185.180.203.55&clientType=0&zs=43&id=6550748924548&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd463.okcdn.ru/?expires=1798032650836&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.98&type=5&sig=DoRicsF6P5w&ct=0&urls=185.180.203.55&clientType=0&zs=43&id=6550748924548&rjr=8"
+      "https://vd463.okcdn.ru/?expires=1798066799814&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.98&type=5&sig=tQ0p6wz8PAw&ct=0&urls=185.180.203.55&clientType=0&zs=43&id=6550748924548&rjr=8"
     ]
   },
   {
@@ -42,9 +42,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7345831611012"
     ],
-    "URL_DIRECTA": "https://vd689.okcdn.ru/expires/1798032654442/srcIp/20.161.44.177/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.5/type/5/sig/l6rRoULBi7c/ct/8/urls/185.226.55.45/clientType/0/zs/43/id/2888006109943/rjr/8/video/",
+    "URL_DIRECTA": "https://vd689.okcdn.ru/expires/1798066805673/srcIp/40.75.173.58/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.5/type/5/sig/2GnCZi5On-g/ct/8/urls/95.163.35.87/clientType/0/zs/43/id/2888006109943/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd689.okcdn.ru/expires/1798032654442/srcIp/20.161.44.177/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.5/type/5/sig/l6rRoULBi7c/ct/8/urls/185.226.55.45/clientType/0/zs/43/id/2888006109943/rjr/8/video/"
+      "https://vd689.okcdn.ru/expires/1798066805673/srcIp/40.75.173.58/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.5/type/5/sig/2GnCZi5On-g/ct/8/urls/95.163.35.87/clientType/0/zs/43/id/2888006109943/rjr/8/video/"
     ]
   },
   {
@@ -66,8 +66,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7345821256324"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd468.okcdn.ru/?expires=1798066810425&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.103&type=5&sig=YVz3ElFLp1E&ct=0&urls=185.226.55.47&clientType=0&zs=43&id=6550693481092&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd468.okcdn.ru/?expires=1798066810425&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.103&type=5&sig=YVz3ElFLp1E&ct=0&urls=185.226.55.47&clientType=0&zs=43&id=6550693481092&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "MONSTER_HIGH",
@@ -88,10 +90,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7345799301764"
     ],
-    "URL_DIRECTA": "https://vd434.okcdn.ru/?expires=1798032660100&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.54&type=5&sig=KdfFUy9EaI8&ct=0&urls=185.180.203.120&clientType=0&zs=43&id=6550684043908&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd434.okcdn.ru/?expires=1798032660100&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.54&type=5&sig=KdfFUy9EaI8&ct=0&urls=185.180.203.120&clientType=0&zs=43&id=6550684043908&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "MONSTER_HIGH",
@@ -112,9 +112,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7343737735812"
     ],
-    "URL_DIRECTA": "https://vd468.okcdn.ru/expires/1798032662855/srcIp/20.161.44.177/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.103/type/5/sig/7Vp3w9U8sBs/ct/8/urls/178.237.23.12/clientType/0/zs/43/id/2900095077111/rjr/8/video/",
+    "URL_DIRECTA": "https://vd468.okcdn.ru/expires/1798066818123/srcIp/40.75.173.58/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.103/type/5/sig/82BAHU0jTIA/ct/8/urls/178.237.23.12/clientType/0/zs/43/id/2900095077111/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd468.okcdn.ru/expires/1798032662855/srcIp/20.161.44.177/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.103/type/5/sig/7Vp3w9U8sBs/ct/8/urls/178.237.23.12/clientType/0/zs/43/id/2900095077111/rjr/8/video/"
+      "https://vd468.okcdn.ru/expires/1798066818123/srcIp/40.75.173.58/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.103/type/5/sig/82BAHU0jTIA/ct/8/urls/178.237.23.12/clientType/0/zs/43/id/2900095077111/rjr/8/video/"
     ]
   },
   {
@@ -136,9 +136,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7342861453956"
     ],
-    "URL_DIRECTA": "https://vd539.okcdn.ru/?expires=1798032665989&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.49&type=3&sig=Ub8c149yB0Q&ct=0&urls=95.163.35.24&clientType=0&zs=43&id=6545836804740&rjr=8",
+    "URL_DIRECTA": "https://vd539.okcdn.ru/?expires=1798066822396&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.49&type=3&sig=mypK66B23rI&ct=0&urls=95.163.35.24&clientType=0&zs=43&id=6545836804740&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd539.okcdn.ru/?expires=1798032665989&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.49&type=3&sig=Ub8c149yB0Q&ct=0&urls=95.163.35.24&clientType=0&zs=43&id=6545836804740&rjr=8"
+      "https://vd539.okcdn.ru/?expires=1798066822396&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.49&type=3&sig=mypK66B23rI&ct=0&urls=95.163.35.24&clientType=0&zs=43&id=6545836804740&rjr=8"
     ]
   },
   {
@@ -160,9 +160,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7342777043588"
     ],
-    "URL_DIRECTA": "https://vd590.okcdn.ru/expires/1798032669766/srcIp/20.161.44.177/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.96/type/5/sig/09m4rtxhTAg/ct/8/urls/176.112.172.21/clientType/0/zs/43/id/2894086408951/rjr/8/video/",
+    "URL_DIRECTA": "https://vd590.okcdn.ru/expires/1798066827095/srcIp/40.75.173.58/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.96/type/5/sig/aBdAvGCR8oY/ct/8/urls/176.112.172.21/clientType/0/zs/43/id/2894086408951/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd590.okcdn.ru/expires/1798032669766/srcIp/20.161.44.177/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.96/type/5/sig/09m4rtxhTAg/ct/8/urls/176.112.172.21/clientType/0/zs/43/id/2894086408951/rjr/8/video/"
+      "https://vd590.okcdn.ru/expires/1798066827095/srcIp/40.75.173.58/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.96/type/5/sig/aBdAvGCR8oY/ct/8/urls/176.112.172.21/clientType/0/zs/43/id/2894086408951/rjr/8/video/"
     ]
   },
   {
@@ -184,9 +184,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7342761904772"
     ],
-    "URL_DIRECTA": "https://vd473.okcdn.ru/?expires=1798032673256&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.122&type=5&sig=hWhpvrGEe_4&ct=0&urls=95.163.35.17&clientType=0&zs=43&id=6545666280068&rjr=8",
+    "URL_DIRECTA": "https://vd473.okcdn.ru/?expires=1798066830886&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.122&type=5&sig=MaerfY_L_dk&ct=0&urls=178.237.23.15&clientType=0&zs=43&id=6545666280068&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd473.okcdn.ru/?expires=1798032673256&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.122&type=5&sig=hWhpvrGEe_4&ct=0&urls=95.163.35.17&clientType=0&zs=43&id=6545666280068&rjr=8"
+      "https://vd473.okcdn.ru/?expires=1798066830886&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.122&type=5&sig=MaerfY_L_dk&ct=0&urls=178.237.23.15&clientType=0&zs=43&id=6545666280068&rjr=8"
     ]
   },
   {
@@ -208,9 +208,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7342198295172"
     ],
-    "URL_DIRECTA": "https://vd472.okcdn.ru/?expires=1798032676070&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.121&type=3&sig=7th6XzqL61E&ct=0&urls=176.112.172.93&clientType=0&zs=43&id=6545019177604&rjr=8",
+    "URL_DIRECTA": "https://vd472.okcdn.ru/?expires=1798066835035&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.121&type=3&sig=Aby-1bAPxNA&ct=0&urls=176.112.172.93&clientType=0&zs=43&id=6545019177604&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd472.okcdn.ru/?expires=1798032676070&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.121&type=3&sig=7th6XzqL61E&ct=0&urls=176.112.172.93&clientType=0&zs=43&id=6545019177604&rjr=8"
+      "https://vd472.okcdn.ru/?expires=1798066835035&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.121&type=3&sig=Aby-1bAPxNA&ct=0&urls=176.112.172.93&clientType=0&zs=43&id=6545019177604&rjr=8"
     ]
   },
   {
@@ -232,9 +232,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7342113229444"
     ],
-    "URL_DIRECTA": "https://vd760.okcdn.ru/?expires=1798032680067&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=atxDir1tzkk&ct=0&urls=176.112.172.23&clientType=0&zs=43&id=6544618621572&rjr=8",
+    "URL_DIRECTA": "https://vd760.okcdn.ru/?expires=1798066839012&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=panCkK4XFy0&ct=0&urls=176.112.172.23&clientType=0&zs=43&id=6544618621572&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd760.okcdn.ru/?expires=1798032680067&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=atxDir1tzkk&ct=0&urls=176.112.172.23&clientType=0&zs=43&id=6544618621572&rjr=8"
+      "https://vd760.okcdn.ru/?expires=1798066839012&srcIp=40.75.173.58&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=panCkK4XFy0&ct=0&urls=176.112.172.23&clientType=0&zs=43&id=6544618621572&rjr=8"
     ]
   },
   {
@@ -256,9 +256,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7342086163076"
     ],
-    "URL_DIRECTA": "https://vd702.okcdn.ru/?expires=1798032684045&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.18&type=1&sig=6e6jVQRCXFA&ct=0&urls=185.226.55.13&clientType=0&zs=43&id=6544509831812&rjr=8",
+    "URL_DIRECTA": "https://vd702.okcdn.ru/expires/1798066842949/clientType/0/srcIp/40.75.173.58/type/2/mid/7342086163076/id/6544509831812/ms/176.112.172.18/zs/43/srcAg/CHROME/urls/178.237.23.1/oq/0/pr/10/ct/28/sig/6-L8Yh_2RlA/ondemand/CISVvJm8vgESFAiElbyZvL4BEISVvJm8vgEYASABGhQIhJW8mby-ARCElbyZvL4BGAEgAiADKAIwAzgCeMcDgAEDce9tbhx9QWQ/fn/track.m3u8",
     "URLS_DIRECTAS": [
-      "https://vd702.okcdn.ru/?expires=1798032684045&srcIp=20.161.44.177&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.18&type=1&sig=6e6jVQRCXFA&ct=0&urls=185.226.55.13&clientType=0&zs=43&id=6544509831812&rjr=8"
+      "https://vd702.okcdn.ru/expires/1798066842949/clientType/0/srcIp/40.75.173.58/type/2/mid/7342086163076/id/6544509831812/ms/176.112.172.18/zs/43/srcAg/CHROME/urls/178.237.23.1/oq/0/pr/10/ct/28/sig/6-L8Yh_2RlA/ondemand/CISVvJm8vgESFAiElbyZvL4BEISVvJm8vgEYASABGhQIhJW8mby-ARCElbyZvL4BGAEgAiADKAIwAzgCeMcDgAEDce9tbhx9QWQ/fn/track.m3u8"
     ]
   }
 ]
