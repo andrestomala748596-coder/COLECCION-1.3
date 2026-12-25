@@ -18,8 +18,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9033312242299"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd338.okcdn.ru/expires/1798257536959/srcIp/3.42.157.115/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/176.112.172.77/type/3/sig/IUeNfRP-T-w/ct/8/urls/95.163.35.6/clientType/0/zs/43/id/7846414322299/rjr/8/video/",
+    "URLS_DIRECTAS": [
+      "https://vd338.okcdn.ru/expires/1798257536959/srcIp/3.42.157.115/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/176.112.172.77/type/3/sig/IUeNfRP-T-w/ct/8/urls/95.163.35.6/clientType/0/zs/43/id/7846414322299/rjr/8/video/"
+    ]
   },
   {
     "CATEGORIA": "BALTO",
@@ -40,9 +42,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9033310276219"
     ],
-    "URL_DIRECTA": "https://ok6-9.vkuser.net/expires/1798237603531/srcIp/20.169.123.38/pr/10/srcAg/CHROME/ch/1676822812/ms/95.142.206.136/type/3/sig/FV9dGc57Vyc/ct/8/urls/176.112.172.54%3B95.163.35.62/clientType/0/zs/43/id/7846410717819/video/",
+    "URL_DIRECTA": "https://ok6-9.vkuser.net/expires/1798257541227/srcIp/3.42.157.115/pr/10/srcAg/CHROME/ch/1676822812/ms/95.142.206.136/type/3/sig/c_nc--WYONY/ct/8/urls/176.112.172.54%3B95.163.35.62/clientType/0/zs/43/id/7846410717819/video/",
     "URLS_DIRECTAS": [
-      "https://ok6-9.vkuser.net/expires/1798237603531/srcIp/20.169.123.38/pr/10/srcAg/CHROME/ch/1676822812/ms/95.142.206.136/type/3/sig/FV9dGc57Vyc/ct/8/urls/176.112.172.54%3B95.163.35.62/clientType/0/zs/43/id/7846410717819/video/"
+      "https://ok6-9.vkuser.net/expires/1798257541227/srcIp/3.42.157.115/pr/10/srcAg/CHROME/ch/1676822812/ms/95.142.206.136/type/3/sig/c_nc--WYONY/ct/8/urls/176.112.172.54%3B95.163.35.62/clientType/0/zs/43/id/7846410717819/video/"
     ]
   },
   {
@@ -64,9 +66,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9033311455867"
     ],
-    "URL_DIRECTA": "https://vd591.okcdn.ru/expires/1798237607070/srcIp/20.169.123.38/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.29.10/type/3/sig/D8767YdxY90/ct/8/urls/176.112.172.23/clientType/0/zs/43/id/7846412225147/rjr/8/scl/5/video/",
-    "URLS_DIRECTAS": [
-      "https://vd591.okcdn.ru/expires/1798237607070/srcIp/20.169.123.38/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.29.10/type/3/sig/D8767YdxY90/ct/8/urls/176.112.172.23/clientType/0/zs/43/id/7846412225147/rjr/8/scl/5/video/"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   }
 ]
