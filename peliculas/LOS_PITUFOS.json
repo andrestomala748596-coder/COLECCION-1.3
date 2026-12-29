@@ -19,8 +19,10 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/los-pitufos-1-dan-TxXNUqWQCJcOSSgL"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://videa.hu/static/w1080p/8.3056937.2544586.1.0.1.1?md5=QE47V8z8k0ji79ZJTFjGmg&expires=1798537678",
+    "URLS_DIRECTAS": [
+      "https://videa.hu/static/w1080p/8.3056937.2544586.1.0.1.1?md5=QE47V8z8k0ji79ZJTFjGmg&expires=1798537678"
+    ]
   },
   {
     "CATEGORIA": "LOS_PITUFOS",
@@ -42,8 +44,10 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/los-pitufos-2-dan-qwcNZvHZ4y8cYlau"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3056354.2544586.1.0.1.1?md5=LxFsg-zT8j3ob2dkUcSPLQ&expires=1798537681",
+    "URLS_DIRECTAS": [
+      "https://videa.hu/static/w720p/8.3056354.2544586.1.0.1.1?md5=LxFsg-zT8j3ob2dkUcSPLQ&expires=1798537681"
+    ]
   },
   {
     "CATEGORIA": "LOS_PITUFOS",
@@ -65,7 +69,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/los-pitufos-3-la-aldea-nCE211BiesmHAPtR"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3056935.2544586.1.0.1.1?md5=xsOrfAn4xYdB8k884tfyvA&expires=1798537684",
+    "URLS_DIRECTAS": [
+      "https://videa.hu/static/w720p/8.3056935.2544586.1.0.1.1?md5=xsOrfAn4xYdB8k884tfyvA&expires=1798537684"
+    ]
   }
 ]
