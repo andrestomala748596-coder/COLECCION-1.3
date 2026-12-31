@@ -18,9 +18,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4232745716329"
     ],
-    "URL_DIRECTA": "https://vd523.okcdn.ru/expires/1798761839912/srcIp/20.64.24.76/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.33/type/5/sig/jUoZUOHR7qE/ct/8/urls/176.112.172.92/clientType/0/zs/43/id/6687319067241/rjr/8/video/",
+    "URL_DIRECTA": "https://vd523.okcdn.ru/?expires=1798781778958&srcIp=3.41.210.117&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.33&type=5&sig=oBR4a-JQlzE&ct=0&urls=176.112.172.92&clientType=0&zs=43&id=6687319067241&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd523.okcdn.ru/expires/1798761839912/srcIp/20.64.24.76/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.33/type/5/sig/jUoZUOHR7qE/ct/8/urls/176.112.172.92/clientType/0/zs/43/id/6687319067241/rjr/8/video/"
+      "https://vd523.okcdn.ru/?expires=1798781778958&srcIp=3.41.210.117&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.33&type=5&sig=oBR4a-JQlzE&ct=0&urls=176.112.172.92&clientType=0&zs=43&id=6687319067241&rjr=8"
     ]
   },
   {
@@ -42,9 +42,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4190841080425"
     ],
-    "URL_DIRECTA": "https://vd485.okcdn.ru/expires/1798761855170/srcIp/20.64.24.76/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/95.163.35.111/mid/4190841080425/type/5/subId/7664808233569/sig/KuTc7hfwAgc/ct/8/du/3184544/urls/176.112.172.2/clientType/0/asubs/y/zs/43/id/7664808233569/rjr/8/video/",
+    "URL_DIRECTA": "https://vd485.okcdn.ru/expires/1798781827985/srcIp/3.41.210.117/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/95.163.35.111/mid/4190841080425/type/5/subId/7664808233569/sig/d_4r1aVMJrE/ct/8/du/3184544/urls/185.180.203.62/clientType/0/asubs/y/zs/43/id/7664808233569/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd485.okcdn.ru/expires/1798761855170/srcIp/20.64.24.76/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/95.163.35.111/mid/4190841080425/type/5/subId/7664808233569/sig/KuTc7hfwAgc/ct/8/du/3184544/urls/176.112.172.2/clientType/0/asubs/y/zs/43/id/7664808233569/rjr/8/video/"
+      "https://vd485.okcdn.ru/expires/1798781827985/srcIp/3.41.210.117/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/95.163.35.111/mid/4190841080425/type/5/subId/7664808233569/sig/d_4r1aVMJrE/ct/8/du/3184544/urls/185.180.203.62/clientType/0/asubs/y/zs/43/id/7664808233569/rjr/8/video/"
     ]
   },
   {
@@ -66,9 +66,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6294114601599"
     ],
-    "URL_DIRECTA": "https://vd626.okcdn.ru/?expires=1798761861157&srcIp=20.64.24.76&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.23&type=5&sig=S2Ae6eYwdTs&ct=0&urls=176.112.172.50&clientType=0&zs=43&id=5350672108159&rjr=8",
+    "URL_DIRECTA": "https://vd626.okcdn.ru/?expires=1798781831012&srcIp=3.41.210.117&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.23&type=5&sig=VrkYKnW21RU&ct=0&urls=176.112.172.50&clientType=0&zs=43&id=5350672108159&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd626.okcdn.ru/?expires=1798761861157&srcIp=20.64.24.76&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.23&type=5&sig=S2Ae6eYwdTs&ct=0&urls=176.112.172.50&clientType=0&zs=43&id=5350672108159&rjr=8"
+      "https://vd626.okcdn.ru/?expires=1798781831012&srcIp=3.41.210.117&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.23&type=5&sig=VrkYKnW21RU&ct=0&urls=176.112.172.50&clientType=0&zs=43&id=5350672108159&rjr=8"
     ]
   },
   {
@@ -90,9 +90,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7493930453636"
     ],
-    "URL_DIRECTA": "https://vd469.okcdn.ru/?expires=1798761892397&srcIp=20.64.24.76&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.104&type=5&sig=xTOfHykVKpc&ct=0&urls=185.180.203.121&clientType=0&zs=43&id=6791605258884&rjr=8",
+    "URL_DIRECTA": "https://vd469.okcdn.ru/?expires=1798781957141&srcIp=3.41.210.117&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.104&type=5&sig=8F2I-9PzuMk&ct=0&urls=185.180.203.121&clientType=0&zs=43&id=6791605258884&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd469.okcdn.ru/?expires=1798761892397&srcIp=20.64.24.76&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.104&type=5&sig=xTOfHykVKpc&ct=0&urls=185.180.203.121&clientType=0&zs=43&id=6791605258884&rjr=8"
+      "https://vd469.okcdn.ru/?expires=1798781957141&srcIp=3.41.210.117&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.104&type=5&sig=8F2I-9PzuMk&ct=0&urls=185.180.203.121&clientType=0&zs=43&id=6791605258884&rjr=8"
     ]
   }
 ]
